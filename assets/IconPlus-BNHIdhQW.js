@@ -1,0 +1,1 @@
+import{t as e}from"./Icon-DTMLG-9S.js";import{t}from"./jsx-runtime-CldxteV5.js";var n=t();function r(t){return(0,n.jsx)(e,{fill:`none`,viewBox:`0 0 24 24`,...t,children:(0,n.jsx)(`path`,{stroke:`currentColor`,strokeLinecap:`round`,strokeLinejoin:`round`,strokeWidth:2,d:`M12 6v6m0 0v6m0-6h6m-6 0H6`})})}export{r as t};
